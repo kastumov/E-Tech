@@ -1,0 +1,1 @@
+$("input[value='All']").parents('li').addClass("posts [data-category]");

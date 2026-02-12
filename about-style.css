@@ -1,0 +1,556 @@
+/*стандартные теги*/
+body{
+background:white;
+color:#2a3034;
+font-family: Montserrat,Nunito Sans,Arial;
+margin: 0;
+height: 100vh;
+}
+
+*, :after, :before{
+	box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6 {
+margin-block-start: 0px;
+margin-block-end: 0px;
+}
+
+.background {
+	min-height: 100%;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+a:-webkit-any-link {
+	text-decoration: none;
+	color: inherit;
+}
+
+button{
+padding: 0;
+font: inherit;
+color: inherit;
+background: 0;
+border: 0;
+outline: 0;
+}
+
+i {
+	margin: 0;
+	padding: 0;
+	font: inherit;
+	color: inherit;
+	outline: 0;
+	vertical-align: middle;
+	display: inline-block;
+}
+
+img {
+	vertical-align: middle;
+	border: none;
+	pointer-events: none;
+}
+
+/*Запрещение выделения текста*/
+.no-select {
+	-webkit-touch-callout: none; /* iOS Safari */
+	-webkit-user-select: none; /* Safari */
+	-khtml-user-select: none; /* Konqueror HTML */
+	-moz-user-select: none; /* Старая версия Firefox */
+	-ms-user-select: none; /* Internet Explorer/Edge */
+	user-select: none; /* Версия без префиксов, подддерживается Chrome, Edge, Opera and Firefox */
+}
+
+/*настройка шапки*/
+.head-border {
+	border-bottom: 1px solid silver;
+}
+
+
+.head {
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-evenly;
+background:#ffffffcd;
+backdrop-filter: blur(8px);
+min-width: 1024px;
+width: 100%;
+height: 80px;
+padding: 0px 96px;
+margin-bottom: 6px;
+box-shadow: 0 5px 15px -6px #0003 ;
+position: sticky;
+top: 0;
+z-index: 2;
+}
+
+/*Логотип*/
+.img-logo {
+	display: block;
+	width: 200px;
+}
+
+/*Кнопка каталога*/
+
+.button-style {
+ border-radius: 8px;
+ padding: 0px 20px;
+ color: white;
+ background-color: #00b0f9;
+ border: 0px solid;
+ height: 44px;
+ font-size: 16px;
+ cursor: pointer;
+ font-weight: 500;
+}
+
+.button-style:hover {
+ background-color: #00c6ff;
+}
+
+.button-style:active {
+	background-color: silver;
+	color: white;
+}
+
+.button-style i{
+	margin-right: 6px;
+}
+
+.catalog-div {
+	 margin: 0 16px;
+	 min-width: max-content;
+}
+
+/*Поле поиска*/
+.search-form {
+	position: relative;
+	display: flex;
+	align-items: center;
+	max-width: 600px;
+	width: 60vw;
+	height: 55%;
+}
+
+.search-input-div {
+	position: relative;
+	width: 100%;
+	height: 100%;
+}
+
+.search-input {
+	width: inherit;
+	height: inherit;
+	position: relative;
+	background-color: white;
+	display: flex;
+	align-items: center;
+	padding: 6px 60px 6px 14px;
+	border: 1px solid;
+	border-color: silver;
+	border-radius: 8px;
+	cursor: text;
+}
+
+.search-input:focus {
+	border-color: gray;
+}
+
+input {
+	padding: 0;
+	font: inherit;
+	color: black;
+	background: 0;
+	border: 0;
+	outline: 0;
+}
+
+/*Настройка кнопки отмены в строке поиска*/
+[type="search"]::-webkit-search-cancel-button{
+	/*Удаление кнопки*/
+	-webkit-appearance: none;
+	appearance: none;
+	/*Настройка стиля новой кнопки*/
+	margin: 6px;
+	height: 20px;
+	width: 20px;
+	background-image: url(png-Icons/Reset-button.png);
+	cursor: pointer;
+	background-size: 20px 20px;
+}
+
+[type="search"]::-webkit-search-cancel-button:active{
+	background-image: url(png-Icons/Reset-button-active.png);
+}
+
+.search-input::placeholder {
+	color: silver;
+}
+
+/*Кнопка поиска*/
+.search-button-div {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+}
+
+.search-button {
+	margin: 0;
+	padding: 0 16px 0 16px;
+	border-radius: 0 8px 8px 0;
+	color: black;
+	background-color: #fff0;
+	border: 0px solid;
+	height: 100%;
+	width: 100%;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.search-button:hover{
+	background-color: #fff0;
+	color: #00c6ff;
+}
+
+.search-button:active,
+.search-form:focus-within .search-button  {
+	background-color: #00c6ff;
+	color: white;
+}
+
+/*Навигационные гиперссылки*/
+.navigate {
+	display: flex;
+	column-gap: 16px;
+	margin-left: 24px;
+	min-width: max-content;
+}
+
+.nav-block {
+	font-size: 16px;
+	text-align: center;
+}
+
+.nav-block:hover{
+	color: #00c6ff;
+	text-decoration: underline;
+}
+
+.nav-active{
+	color: #00c6ff;
+	text-decoration: underline;
+}
+
+/*Навигационные "хлебные крошки"*/
+.breadcrumbs{
+	min-width: 1024px;
+	max-width: 2560px;
+	margin:20px 0 16px 0;
+	padding: 0 8vw;
+}
+
+.crumbs{
+	margin: 0;
+	padding: 0;
+}
+
+/*удаление знаков разметки и горизонтальное размещение*/
+.crumbs li{
+	display: inline-block;
+	color: gray;
+	font-size: 14px;
+}
+
+/*добавление разделителя перед каждым пунктом*/
+.crumbs li::before{
+	content: "▶";
+	margin-left: 5px;
+	margin-right: 10px;
+	color: darkgray;
+}
+
+.crumbs a:hover{
+	color: #00c6ff;
+}
+
+/*удаление разделителя перед первым пунктом*/
+.crumbs li:first-child::before{
+	content: "";
+	margin: 0;
+}
+
+/*Основной контент страницы*/
+.content{
+background: white;
+padding-bottom: 16px;
+min-width: 1024px;
+max-width: 2560px;
+flex: 1 1 auto;
+}
+
+.content-text p{
+	font-size: 16px;
+	text-align: justify;
+	margin: 24px 0;
+	line-height: 26px;
+
+}
+
+.content-text h2{
+	margin: 4px 0 4px 0;
+}
+
+.content-text{
+	padding: 0 8vw;
+}
+
+.content-text ul{
+	padding: 0 0 0 36px;
+	margin-bottom: 24px;
+	line-height: 26px;
+
+}
+
+.content-text a{
+	text-decoration: underline;
+}
+
+.content-text a:hover{
+	color: #00c6ff;
+}
+
+/*Блок с полем для подписки на рассылку*/
+.distrib {
+	padding: 12px 48px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: white;
+	border-top: 1px solid gainsboro;
+	border-bottom: 1px solid gainsboro;
+	width: 100%;
+	height: 80px;
+	margin: 0 auto;
+	min-width: 1024px;
+	max-width: 2560px;
+}
+
+.distrib-text {
+	font-size: 18px;
+	font-weight: 600;
+	margin-right: 40px;
+}
+
+.email-form {
+	max-width: 750px;
+	width: 35vw;
+	height: 40px;
+}
+
+.distrib-input {
+	border: 1px solid silver;
+	border-radius: 8px;
+	cursor: text;
+	padding: 6px 10px 6px 10px;
+	width: 100%;
+	height: 100%;
+}
+
+.distrib-input:focus {
+	border-color: gray;
+}
+
+.distrib-btn {
+	background-color: #00b0f9;
+	color: white;
+	border-radius: 8px;
+	border: none;
+	margin-left: 24px;
+	height: 40px;
+	font-weight: 400;
+	padding: 8px 16px;
+	cursor: pointer;
+}
+
+.distrib-btn:hover {
+	background-color: #00c6ff;
+}
+
+
+
+/*Подвал*/
+.footer {
+	padding: 40px 0 20px 0;
+	background: #0d1b2f;
+	width: 100%;
+	min-width: 1024px;
+}
+
+.footer-content {
+	max-width: 2560px;
+	width: 80%;
+	margin: 0 auto;
+}
+
+.head-div {
+	display: flex;
+	align-items: flex-start;	
+	justify-content: space-evenly;
+	gap: 30px;
+}
+
+.footer-div{
+	display: flex;
+	flex-direction: row;
+}
+
+/*Логотип подвала*/
+.footer-logo-div {
+	margin-right: 16px;
+	display: flex;
+}
+
+.footer-logo{
+
+}
+
+.footer-img-logo{
+	width: 200px;
+}
+
+.footer-head {
+	color: #ffffffbf;
+	font-size: 18px;
+	font-weight: 600;
+	cursor: pointer;
+	margin-bottom: 15px;
+}
+
+.footer-no-link {
+	color: #ffffffbf;
+	font-size: 18px;
+	font-weight: 600;
+	margin-bottom: 15px;
+}
+
+.footer-head:hover {
+	color: white;
+}
+
+.footer-head:active{
+	color: #00c6ff;
+}
+
+.sub-list{
+	color: white;
+	font-size: 14px;
+}
+
+.sub-item{
+	margin-bottom: 10px;
+}
+
+.sub-item:hover{
+	color: #00c6ff;
+}
+
+.sub-item-active{
+	color: #00c6ff;
+}
+
+.social-grid {
+	margin-top: 15px;
+	display: grid;
+	align-items: center;
+	gap: 12px;
+	grid-template-columns: repeat(4, 40px);
+}
+
+.social-a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #f0f0f032;
+	border-radius: 10px;
+	cursor: pointer;
+	box-shadow: 0 0 8px 0 #0003;
+	width: 40px;
+	height: 40px;
+}
+
+.social-a:hover {
+	background: #f0f0f01b;
+}
+
+.social-a:active{
+	background-color: #f0f0f066;
+}
+
+.social-img {
+	transition: width 0.4s;
+	width: 55%;
+}
+
+.contacts-div {
+	width: 24%;
+}
+
+.footer-info {
+
+}
+
+.number-text {
+	font-size: 18px;
+	font-weight: 550;
+	color: white;
+	margin-bottom: 6px;
+	cursor: pointer;
+
+}
+
+.number-a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.number-a:hover, .email-text:hover, .adress-text:hover{
+	color: #ffffffbf;
+}
+
+.number-a:active, .email-text:active, .adress-text:active {
+	color: #00c6ff;
+}
+
+.email-text {
+	font-size: 14px;
+	font-weight: 400;
+	color: white;
+	margin-bottom: 7px;
+}
+
+.adress-text {
+	font-size: 14px;
+	color: white;
+	font-weight: 400;
+}
+
+.footer-text{
+	font-weight: 450;
+	color: #ffffffb1;
+	font-size: 14px;
+}
+
+.footer-border{
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #e9ebf032;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}

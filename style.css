@@ -1,0 +1,1099 @@
+/*стандартные теги*/
+body{
+background:white;
+color:#2a3034;
+font-family: Montserrat,Nunito Sans,Arial;
+margin: 0;
+height: 100vh;
+}
+
+*, :after, :before{
+	box-sizing: border-box;
+}
+
+h1,h2,h3,h4,h5,h6 {
+margin-block-start: 0px;
+margin-block-end: 0px;
+}
+
+.background {
+	min-height: 100%;
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+}
+
+a:-webkit-any-link {
+	text-decoration: none;
+	color: inherit;
+}
+
+button{
+padding: 0;
+font: inherit;
+color: inherit;
+background: 0;
+border: 0;
+outline: 0;
+}
+
+i {
+	margin: 0;
+	padding: 0;
+	font: inherit;
+	color: inherit;
+	outline: 0;
+	margin-block-start: 0;
+	margin-block-end: 0;
+	vertical-align: middle;
+	display: inline-block;
+}
+
+img {
+	vertical-align: middle;
+	border: none;
+	pointer-events: none;
+}
+
+/*Запрещение выделения текста*/
+.no-select {
+	-webkit-touch-callout: none; /* iOS Safari */
+	-webkit-user-select: none; /* Safari */
+	-khtml-user-select: none; /* Konqueror HTML */
+	-moz-user-select: none; /* Старая версия Firefox */
+	-ms-user-select: none; /* Internet Explorer/Edge */
+	user-select: none; /* Версия без префиксов, подддерживается Chrome, Edge, Opera and Firefox */
+}
+
+/*настройка шапки*/
+.head-border {
+	border-bottom: 1px solid silver;
+}
+
+
+.head {
+display: flex;
+flex-direction: row;
+align-items: center;
+justify-content: space-evenly;
+background:#ffffffcd;
+backdrop-filter: blur(8px);
+min-width: 1024px;
+width: 100%;
+height: 80px;
+padding: 0px 96px;
+margin-bottom: 6px;
+box-shadow: 0 5px 15px -6px #0003 ;
+position: sticky;
+top: 0;
+z-index: 2;
+}
+
+/*Логотип*/
+.img-logo {
+	display: block;
+	width: 200px;
+}
+
+/*Кнопка каталога*/
+
+.button-style {
+ border-radius: 8px;
+ padding: 9px 20px;
+ color: white;
+ background-color: #00b0f9;
+ border: 0px solid;
+ height: 44px;
+ font-size: 16px;
+ cursor: pointer;
+ font-weight: 500;
+}
+
+.button-style:hover {
+ background-color: #00c6ff;
+}
+
+.button-style:active {
+	background-color: silver;
+	color: white;
+}
+
+.button-style i{
+	margin-right: 6px;
+}
+
+.catalog-div {
+	 margin: 0 16px;
+	 min-width: max-content;
+}
+
+/*Поле поиска*/
+.search-form {
+	position: relative;
+	display: flex;
+	align-items: center;
+	max-width: 600px;
+	width: 60vw;
+	height: 55%;
+}
+
+.search-input-div {
+	position: relative;
+	width: 100%;
+	height: 100%;
+}
+
+.search-input {
+	width: inherit;
+	height: inherit;
+	position: relative;
+	background-color: white;
+	display: flex;
+	align-items: center;
+	padding: 6px 60px 6px 14px;
+	border: 1px solid;
+	border-color: silver;
+	border-radius: 8px;
+	cursor: text;
+}
+
+.search-input:focus {
+	border-color: gray;
+}
+
+input {
+	padding: 0;
+	font: inherit;
+	color: black;
+	background: 0;
+	border: 0;
+	outline: 0;
+}
+
+/*Настройка кнопки отмены в строке поиска*/
+[type="search"]::-webkit-search-cancel-button{
+	/*Удаление кнопки*/
+	-webkit-appearance: none;
+	appearance: none;
+	/*Настройка стиля новой кнопки*/
+	margin: 6px;
+	height: 20px;
+	width: 20px;
+	background-image: url(png-Icons/Reset-button.png);
+	cursor: pointer;
+	background-size: 20px 20px;
+}
+
+[type="search"]::-webkit-search-cancel-button:active{
+	background-image: url(png-Icons/Reset-button-active.png);
+}
+
+.search-input::placeholder {
+	color: silver;
+}
+
+/*Кнопка поиска*/
+.search-button-div {
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	display: flex;
+	align-items: center;
+}
+
+.search-button {
+	margin: 0;
+	padding: 0 16px 0 16px;
+	border-radius: 0 8px 8px 0;
+	color: black;
+	background-color: #fff0;
+	border: 0px solid;
+	height: 100%;
+	width: 100%;
+	font-size: 16px;
+	cursor: pointer;
+}
+
+.search-button:hover{
+	background-color: #fff0;
+	color: #00c6ff;
+}
+
+.search-button:active,
+.search-form:focus-within .search-button  {
+	background-color: #00c6ff;
+	color: white;
+}
+
+/*Навигационные гиперссылки*/
+.navigate {
+	display: flex;
+	column-gap: 16px;
+	margin-left: 24px;
+	min-width: max-content;
+}
+
+.nav-block {
+	font-size: 16px;
+	text-align: center;
+}
+
+.nav-block:hover{
+	color: #00c6ff;
+	text-decoration: underline;
+}
+
+
+/*Основной контент страницы*/
+.content{
+background: white;
+min-width: 1024px;
+max-width: 2560px;
+flex: 1 1 auto;
+}
+
+/*Слайдер с акциями*/
+.slider-container{
+	display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+	position: relative;
+	margin: 32px auto;
+	max-width: 1280px;
+}
+
+.slider-container input{ /*скрывает ипнуты во всем контейнере слайдера*/
+	display: none;
+}
+
+.slider{ /*блок со всеми слайдами и навигацией*/
+	text-align: center;
+	position: relative;
+}
+
+label { /*изменение курсора при наведении*/
+	cursor: pointer;
+}
+
+.slides-overflow{ /*скрывает за собой все картинки*/
+	display: flex;
+	position: relative;
+	overflow: hidden;
+	width: 80vw;
+	height: 350px;
+	border-radius: 20px;
+	
+}
+
+.slider-image{
+	width: 400%;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	flex-shrink: 0;
+	transition: all 0.5s ease-out;
+}
+
+.slide-a{ /*стиль span'ов*/
+	color: white;
+	font-size: 24px;
+	font-weight: bold;
+	width: 100%;
+	height: 100%;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	transition: box-shadow 0.3s;
+}
+
+.slide-a:hover{ /*появление тени на скрывающем слайды блоке*/
+	box-shadow: inset 0 -30px 40px -35px black;
+}
+
+.slide-1{ /*цвета для каждого слайда*/
+	background: url(Promotion/Opening/We-Opened-Blue300.png) center/ cover no-repeat;
+}
+
+.slide-2{
+	background: url(Promotion/Gaming-goods/Gaming-goods300.png) center/ cover no-repeat;
+}
+
+.slide-3{
+	background: url(Promotion/Proc+cool/Proc-cool-sale.png) center/ cover no-repeat;
+}
+
+.slide-4{
+	background: url(Promotion/Corpus+block/Corpus-block-sale300.png) center/ cover no-repeat;
+}
+
+.slider-nav{ /*размещение блока с кнопками навигации*/
+	display: flex;
+	align-items: center;
+	position: absolute;
+	bottom: 6%;
+	right: 3%;
+}
+
+#active label{ /*стиль для лейблов "хлебных крошек"*/
+	border-radius: 10px;
+	display: inline-block; /*расположение в строку*/
+	width: 8px;
+	height: 8px;
+	background: white;
+	transition: all 0.4s;
+	margin: 0 4px;
+}
+
+#active{ /*стиль для блока с хлебными крошками*/
+	padding-right: 10px;
+}
+
+#active label:hover{ /*стиль "хлебных крошек" при наведении*/
+	background: #00c6ff;
+	width: 10px;
+	height: 10px;
+}
+
+#arrows{ /*положение блока со стрелками*/
+
+}
+
+#arrows label:hover{ /*Переход для плавного изменения цвета стрелок при наведении*/
+	transition: background 0.6s;
+}
+
+#arrows label{ /*Расстояние между стрелками*/
+	margin: 0 1px;
+}
+
+/*настройка функционала переключателей*/
+
+/*сдвигает блок слайдов левее при активации свичей*/
+#switch1:checked ~ .slides .slider-image{
+	margin-left: 0;
+}
+
+#switch2:checked ~ .slides .slider-image{
+	margin-left: -100%;
+}
+
+#switch3:checked ~ .slides .slider-image{
+	margin-left: -200%;
+}
+
+#switch4:checked ~ .slides .slider-image{
+	margin-left: -300%;
+}
+
+/*цвет активной "хлебной крошки"*/
+#switch1:checked ~ .slider-nav #active label:nth-child(1),
+#switch2:checked ~ .slider-nav #active label:nth-child(2),
+#switch3:checked ~ .slider-nav #active label:nth-child(3),
+#switch4:checked ~ .slider-nav #active label:nth-child(4){
+	background: #00c6ff;
+	width: 10px;
+	height: 10px;
+}
+
+ /*настройка переключения и положения для левой стрелки*/
+ /*если свитчи активны, то идет обращение к лейблу из блока со стрелками*/
+ #switch1:checked ~ .slider-nav #arrows label:nth-child(4),
+ #switch2:checked ~ .slider-nav #arrows label:nth-child(1),
+ #switch3:checked ~ .slider-nav #arrows label:nth-child(2),
+ #switch4:checked ~ .slider-nav #arrows label:nth-child(3){
+ 	background: url('svg-Icons/arrow-left-black.svg') no-repeat white center/35%; /*заливка фона картинкой*/
+	border-radius: 100%;
+	float: left;
+	height: 40px;
+	width: 40px;
+ }
+
+/*настройка переключения и положения для правой стрелки*/
+ /*если свитчи активны, то идет обращение к лейблу из блока со стрелками*/
+ #switch1:checked ~ .slider-nav #arrows label:nth-child(2),
+ #switch2:checked ~ .slider-nav #arrows label:nth-child(3),
+ #switch3:checked ~ .slider-nav #arrows label:nth-child(4),
+ #switch4:checked ~ .slider-nav #arrows label:nth-child(1){
+ 	background: url('svg-Icons/arrow-right-black.svg') no-repeat white center/35%; /*заливка фона картинкой*/
+	border-radius: 100%;
+	float: right;
+	height: 40px;
+	width: 40px;
+ }
+
+ /*настройка цвета для левой стрелки при наведении*/
+ #switch1:checked ~ .slider-nav #arrows label:nth-child(4):hover,
+ #switch2:checked ~ .slider-nav #arrows label:nth-child(1):hover,
+ #switch3:checked ~ .slider-nav #arrows label:nth-child(2):hover,
+ #switch4:checked ~ .slider-nav #arrows label:nth-child(3):hover{
+ 	background: url('svg-Icons/arrow-left-white.svg') no-repeat #00c6ff center/35%;
+ }
+
+/*настройка цвета для правой стрелки при наведении*/
+ #switch1:checked ~ .slider-nav #arrows label:nth-child(2):hover,
+ #switch2:checked ~ .slider-nav #arrows label:nth-child(3):hover,
+ #switch3:checked ~ .slider-nav #arrows label:nth-child(4):hover,
+ #switch4:checked ~ .slider-nav #arrows label:nth-child(1):hover{
+ 	background: url('svg-Icons/arrow-right-white.svg') no-repeat #00c6ff center/35%;
+ }
+
+/*Вкладка популярных брендов*/
+.popular-brands{
+	max-width: 1280px;
+	width: 100%;
+	margin: 0 auto;
+	padding: 24px 24px;
+	position: relative;
+	display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    align-content: center;
+}
+
+.head-text{
+	margin-bottom: 24px;
+	margin-right: 16px;
+	font-size: 24px;
+	line-height: 36px;
+	font-weight: 700;
+}
+
+.popular-brands input{
+	display: none;
+	position: relative;
+}
+
+.brands{
+	width: 80vw;
+}
+
+.brands-overflow{
+	display: flex;
+	position: relative;
+	overflow: hidden;
+	height: 105px;
+}
+
+.brands-blocks {
+	display: flex;
+	gap: 24px;
+	width: 400%;
+	justify-content: center;
+	align-items: center;
+	float: left;
+	transition: all 0.3s ease-out;
+}
+
+.brands-a {
+	text-align: center;
+	padding: 26px 6px;
+	background: gainsboro;
+	width: 160px;
+	height: 90px;
+	border-radius: 12px;
+	cursor: pointer;
+	overflow: hidden;
+	transition: box-shadow 0.4s;
+}
+
+.brands-a:hover .img-brands{
+	transform: scale(1.1);
+}
+
+.brands-a:hover {
+	box-shadow: 2px 2px 16px -5px rgba(0, 0, 0, 0.4);
+}
+
+.img-brands{
+	width: 80%;
+	transition: transform 0.5s;
+}
+
+.slider-btn{ /*положение блока со стрелками*/
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+	position: absolute;
+	top: 63%;
+	width: 83.5vw;
+	height: 0%;
+	padding: 0 10px;
+	z-index: 2;
+}
+
+#slider-btn label:hover{ /*Переход для плавного изменения цвета стрелок при наведении*/
+	transition: background 0.8s;
+}
+
+#slider-btn label{ /*Расстояние между стрелками*/
+	margin: 0 1px;
+}
+
+/*настройка функционала переключателей*/
+
+/*сдвигает блок слайдов левее при активации свичей*/
+#brands-switch1:checked ~ .brands .brands-blocks{
+	margin-left: 0;
+}
+
+#brands-switch2:checked ~ .brands .brands-blocks{
+	margin-left: -35%;
+}
+
+ /*настройка переключения и положения для левой стрелки*/
+ /*если свитчи активны, то идет обращение к лейблу из блока со стрелками*/
+ #brands-switch2:checked ~ .brands .slider-btn label:nth-child(1){
+ 	background: url('svg-Icons/arrow-left-black.svg') no-repeat #ffffffbf center/35%; /*заливка фона картинкой*/
+	backdrop-filter: blur(5px);
+	border-radius: 100%;
+	float: left;
+	position: inherit;
+	left: -2%;
+	height: 40px;
+	width: 40px;
+	box-shadow: 0 3px 8px rgb(0 0 0 / 20%)
+ }
+
+/*настройка переключения и положения для правой стрелки*/
+ /*если свитчи активны, то идет обращение к лейблу из блока со стрелками*/
+ #brands-switch1:checked ~ .brands .slider-btn label:nth-child(2){
+ 	background: url('svg-Icons/arrow-right-black.svg') no-repeat #ffffffbf center/35%; /*заливка фона картинкой*/
+	backdrop-filter: blur(5px);
+	border-radius: 100%;
+	float: right;
+	position: inherit;
+	right: 2.5%;
+	height: 40px;
+	width: 40px;
+	box-shadow: 0 3px 8px rgb(0 0 0 / 20%);
+ }
+
+ /*настройка цвета для левой стрелки при наведении*/
+ #brands-switch2:checked ~ .brands .slider-btn label:nth-child(1):hover{
+ 	background: url('svg-Icons/arrow-left-white.svg') no-repeat #00c6ff center/35%;
+ }
+
+/*настройка цвета для правой стрелки при наведении*/
+ #brands-switch1:checked ~ .brands .slider-btn label:nth-child(2):hover{
+ 	background: url('svg-Icons/arrow-right-white.svg') no-repeat #00c6ff center/35%;
+ }
+
+.categories {
+	max-width: 1280px;
+	margin: 16px auto;
+	padding: 24px 24px;
+}
+
+.ctg-grid {
+	display: grid;
+	gap: 24px;
+	grid-template-columns: repeat(3,1fr);
+}
+
+.ctg-div {
+	display: inline-grid;
+	overflow: hidden;
+	position: relative;
+	width: 100%;
+	border-radius: 12px;
+	transition: transform 0.8s, box-shadow 0.4s;
+	
+}
+
+.ctg-image {
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+	height: 380px;
+	border-radius: 12px;
+	cursor: pointer;
+	transition: transform 0.8s;
+}
+
+.ctg-div:hover .ctg-image{
+	transform: scale(1.1);
+	
+}
+
+.ctg-div:hover{
+	box-shadow: 8px 8px 14px -6px rgba(0, 0, 0, 0.4);
+}
+
+.ctg-videocard{
+	background-image: url(Images/Categories/Videocard.jpg);
+}
+
+.ctg-ram{
+	background-image: url(Images/Categories/RAM.jpg);
+}
+
+.ctg-corp{
+	background-image: url(Images/Categories/Corpus.jpg);
+}
+
+.ctg-proc{
+	background-image: url(Images/Categories/Processor.png);
+}
+
+.ctg-mon{
+	background-image: url(Images/Categories/Monitor.jpg);
+}
+
+.ctg-ssd{
+	background-image: url(Images/Categories/SSD.jpg);
+}
+
+.ctg-name-div{
+	padding-top: 28px;
+	padding-bottom: 28px;
+}
+
+.back-shadow{
+	position: absolute;
+	bottom: 0%;
+	left: 0%;
+	right: 0%;
+	background: linear-gradient(180deg, #0000 0%, #00000080 100%);
+	border-radius: 12px;
+}
+
+.ctg-name{
+	font-size: 24px;
+	font-weight: 500;
+	color: white !important;
+	padding: 0 24px;
+	text-decoration: none;
+}
+
+.ctg-name:hover{
+	color: #00c6ff !important;
+}
+
+label { /*изменение курсора при наведении*/
+	cursor: pointer;
+}
+
+/*Блок с полем для подписки на рассылку*/
+.distrib {
+	padding: 12px 48px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background: white;
+	border-top: 1px solid gainsboro;
+	border-bottom: 1px solid gainsboro;
+	width: 100%;
+	height: 80px;
+	margin: 0 auto;
+	min-width: 1024px;
+	max-width: 2560px;
+}
+
+.distrib-text {
+	font-size: 18px;
+	font-weight: 600;
+	margin-right: 40px;
+}
+
+.email-form {
+	max-width: 750px;
+	width: 35vw;
+	height: 40px;
+}
+
+.distrib-input {
+	border: 1px solid silver;
+	border-radius: 8px;
+	cursor: text;
+	padding: 6px 10px 6px 10px;
+	width: 100%;
+	height: 100%;
+}
+
+.distrib-input:focus {
+	border-color: gray;
+}
+
+.distrib-btn {
+	background-color: #00b0f9;
+	color: white;
+	border-radius: 8px;
+	border: none;
+	margin-left: 24px;
+	height: 40px;
+	font-weight: 400;
+	padding: 8px 16px;
+	cursor: pointer;
+}
+
+.distrib-btn:hover {
+	background-color: #00c6ff;
+}
+
+
+
+/*Подвал*/
+.footer {
+	padding: 40px 0 20px 0;
+	background: #0d1b2f;
+	width: 100%;
+	min-width: 1024px;
+}
+
+.footer-content {
+	max-width: 2560px;
+	width: 80%;
+	margin: 0 auto;
+}
+
+.head-div {
+	display: flex;
+	align-items: flex-start;	
+	justify-content: space-evenly;
+	gap: 30px;
+}
+
+.footer-div{
+	display: flex;
+	flex-direction: row;
+}
+
+/*Логотип подвала*/
+.footer-logo-div {
+	margin-right: 16px;
+	display: flex;
+}
+
+.footer-logo{
+
+}
+
+.footer-img-logo{
+	width: 200px;
+}
+
+.footer-head {
+	color: #ffffffbf;
+	font-size: 18px;
+	font-weight: 600;
+	margin-bottom: 15px;
+}
+
+.footer-no-link {
+	color: #ffffffbf;
+	font-size: 18px;
+	font-weight: 600;
+	margin-bottom: 15px;
+}
+
+.footer-head:hover {
+	color: white;
+}
+
+.footer-head:active{
+	color: #00c6ff;
+}
+
+.sub-list{
+	color: white;
+	font-size: 14px;
+
+}
+
+.sub-item{
+	margin-bottom: 10px;
+}
+
+.sub-item:hover{
+	color: #00c6ff;
+}
+
+.social-grid {
+	margin-top: 15px;
+	display: grid;
+	align-items: center;
+	gap: 12px;
+	grid-template-columns: repeat(4, 40px);
+}
+
+.social-a {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	background-color: #f0f0f032;
+	border-radius: 10px;
+	cursor: pointer;
+	box-shadow: 0 0 8px 0 #0003;
+	width: 40px;
+	height: 40px;
+}
+
+.social-a:hover {
+	background: #f0f0f01b;
+}
+
+.social-a:active{
+	background-color: #f0f0f066;
+}
+
+.social-img {
+	transition: width 0.4s;
+	width: 55%;
+}
+
+.contacts-div {
+	width: 24%;
+}
+
+.footer-info {
+
+}
+
+.number-text {
+	font-size: 18px;
+	font-weight: 550;
+	color: white;
+	margin-bottom: 6px;
+	cursor: pointer;
+
+}
+
+.number-a {
+	color: inherit;
+	text-decoration: none;
+}
+
+.number-a:hover, .email-text:hover, .adress-text:hover{
+	color: #ffffffbf;
+}
+
+.number-a:active, .email-text:active, .adress-text:active {
+	color: #00c6ff;
+}
+
+.email-text {
+	font-size: 14px;
+	font-weight: 400;
+	color: white;
+	margin-bottom: 7px;
+}
+
+.adress-text {
+	font-size: 14px;
+	color: white;
+	font-weight: 400;
+}
+
+.footer-text{
+	font-weight: 450;
+	color: #ffffffb1;
+	font-size: 14px;
+}
+
+.footer-border{
+	margin-top: 16px;
+	padding-top: 16px;
+	border-top: 1px solid #e9ebf032;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-between;
+}
+
+
+
+
+
+#navigation{
+background:#fff;
+width: 100%;
+padding-bottom: 16px;
+padding-right: 48px;
+padding-left: 48px;
+}
+
+
+#container {
+width: 100%;
+height: 553px;
+display: flex;
+}
+#sidebar{
+background:#fff;
+float:left;
+width:25%;
+height:100%;
+}
+
+
+
+
+
+
+
+
+
+.div_img_instruments{
+	vertical-align: middle;
+	position: relative;
+	display: inline-block;
+}
+
+.img_instruments{
+	height: 22px;
+}
+
+
+
+.navigation_1{
+	margin-right: 0;
+	position: relative;
+}
+
+.swiper_container{
+	margin-left: auto;
+	margin-right: auto;
+	position: relative;
+	overflow: hidden;
+	list-style: none;
+	padding: 0;
+	z-index: 1;
+}
+
+.swiper_wraper{
+	position: relative;
+	flex-shrink: 0;
+	width: 100%;
+	height: 100%;
+	transition-property: transform;
+	z-index: 1;
+	display: flex;
+	box-sizing: content-box;
+}
+
+.block_set{
+	width: auto;
+	margin-right: 16px;
+	cursor: pointer;
+	vertical-align: top;
+	border: 1px solid;
+	border-radius: 8px;
+}
+
+.block_text_set{
+	padding: 7px 15px;
+	font-size: 14px;
+	line-height: 20px;
+	font-weight: 600;
+}
+
+.block_color{
+	color: #303b4a;
+	background-color: #f7f7f8;
+	border-color: #f7f7f8;
+}
+
+.block_color:hover {
+	background-color: #e8e8eb;
+	border-color: #e8e8eb;
+}
+
+.align_block{
+display: inline-flex;
+align-items: center;
+justify-content: center;
+}
+
+.sale_text{
+	margin-right: 4px;
+	color: #e50043;
+}
+
+.img_navigation{
+	width: 16px;
+	height: 16px;
+}
+
+.icon{
+	display: block;
+	pointer-events: none;
+}
+
+
+
+.arrow_button{
+	cursor: pointer;
+	padding: 8px;
+}
+
+.right_arrow_align{
+	right: -16px;
+}
+
+.arrow_navigation_set{
+	position: absolute;
+	z-index: 2;
+	top: 50%;
+	color: #792573;
+	background-color: #ffffff80;
+	backdrop-filter: blur(8px);
+	border-radius: 50%;
+	box-shadow: 0 3px 8px #00000014;
+	transform: translateY(-50%);
+}
+
+.arrow_navigation_set:hover{
+	color: #fff;
+	background-color: #e50043;
+}
+
+.sidebar_category{
+	padding-bottom: 10px;
+}
+
+.sidebar_category_text{
+	font-size: 16px;
+	line-height: 20px;
+	font-weight: 600;
+	word-break: break-word;
+	text-decoration: unset;
+	cursor: pointer;
+	color: inherit;
+	padding-left: 48px;
+}
+
+.sidebar_category_text:hover{
+	color: #386996;
+}
+
+.catalog_head{
+	margin-top: 0px;
+	margin-bottom: 14px;
+	text-align: center;
+}
+
+.sidebar_subcategory{
+	font-size: 14px;
+	margin-top: 10px;
+}
+
+.sidebar_subcategory_box{
+	font-size: 14px;
+	padding-bottom: 3px;
+}
+
+.sidebar_subcategory_text{
+	font-size: 14px;
+	color: inherit;
+	text-decoration: unset;
+	word-break: break-word;
+	cursor: pointer;
+	text-align: left;
+	padding-left: 60px;
+}
+
+.sidebar_subcategory_text:hover{
+	color: #386996;
+}
+
+
